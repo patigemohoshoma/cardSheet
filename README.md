@@ -29,7 +29,7 @@ A fast, intuitive, mobile-first web application designed specifically for Nigeri
 - **Affective & Psychomotor Domains**: 1–5 rating scale for Punctuality, Attentiveness, Neatness, Politeness, Handwriting, Sports, etc.
 - **Attendance & Signatures**: Attendance tally, Class Teacher's remark, Principal's remark, digital seal placeholder, and next term resumption date.
 - **1-Page A4 Print Stylesheet**: Precision `@media print` rules prevent table breaks or blank second pages.
-- **💬 1-Click WhatsApp Direct Dispatch**: Generates a pre-filled `wa.me` message with the student's marks and teacher's remark to send directly to parents with zero friction.
+- **1-Click WhatsApp Direct Dispatch**: Generates a pre-filled `wa.me` message with the student's marks and teacher's remark to send directly to parents with zero friction.
 
 ### 4. School Level Categories & Term Aggregation
 - **School Levels**:
