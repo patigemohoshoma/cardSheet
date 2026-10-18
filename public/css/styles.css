@@ -1,0 +1,97 @@
+/* Custom styles and print layout optimization for Nigerian Teacher Portal */
+
+/* @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,700;0,900;1,700&display=swap'); */
+
+@import url('https://fonts.googleapis.com/css2?family=Fredoka:wdth,wght@75..125,300..700&display=swap');
+
+
+
+
+body {
+  font-family: 'Fredoka', system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Custom Scrollbars */
+.broadsheet-table-wrapper::-webkit-scrollbar {
+  height: 8px;
+  width: 8px;
+}
+.broadsheet-table-wrapper::-webkit-scrollbar-track {
+  background: #f1f5f9;
+}
+.broadsheet-table-wrapper::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 4px;
+}
+.broadsheet-table-wrapper::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+/* Mobile responsive score input */
+.score-cell-input {
+  width: 100%;
+  text-align: center;
+  border-radius: 0.375rem;
+  border: 1px solid #cbd5e1;
+  padding: 0.25rem;
+  font-weight: 500;
+  transition: all 0.15s ease;
+}
+.score-cell-input:focus {
+  outline: none;
+  border-color: #059669;
+  box-shadow: 0 0 0 2px rgba(5, 150, 105, 0.2);
+}
+.score-cell-input.invalid-score {
+  border-color: #ef4444;
+  background-color: #fef2f2;
+  color: #b91c1c;
+}
+
+/* Print Styles */
+@media print {
+  /* Hide non-printable app UI */
+  .no-print,
+  nav,
+  header,
+  footer,
+  #bottomNav,
+  .btn-print-hide {
+    display: none !important;
+  }
+
+  body {
+    background: #ffffff !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  /* Force print background colors & borders */
+  * {
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+
+  /* Report Card Print Layout - Portrait A4 */
+  .report-card-container {
+    box-shadow: none !important;
+    border: 2px solid #000 !important;
+    margin: 0 auto !important;
+    max-width: 100% !important;
+    width: 100% !important;
+    padding: 10mm !important;
+    page-break-inside: avoid !important;
+  }
+
+  @page {
+    size: A4 portrait;
+    margin: 8mm;
+  }
+
+  /* If printing broadsheet, switch to landscape */
+  body.printing-broadsheet @page {
+    size: A4 landscape;
+    margin: 6mm;
+  }
+}

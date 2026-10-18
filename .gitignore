@@ -1,0 +1,14 @@
+# Dependencies
+node_modules/
+    
+# Environment variables
+.env
+    
+# Operating system files
+Thumbs.db
+.DS_Store
+    
+# Optional: large personal test PDFs if you don't want them on GitHub
+*.pdf
+
+*.csv

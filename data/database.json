@@ -1,0 +1,2399 @@
+{
+  "school": {
+    "name": "LAKESIDE COMPREHENSIVE COLLEGE",
+    "motto": "Knowledge, Character & Excellence",
+    "address": "Plot 12, Education Boulevard, Victoria Island, Lagos State, Nigeria",
+    "phone": "+234 802 345 6789",
+    "email": "info@lakesidecollege.edu.ng",
+    "resumptionDate": "Monday, 28th April, 2025",
+    "currentSession": "2024/2025",
+    "currentTerm": "2nd Term"
+  },
+  "classes": [
+    {
+      "id": "class-jss1-sample",
+      "name": "JSS ONE",
+      "category": "JSS_1_3",
+      "session": "2024/2025",
+      "term": "2nd Term",
+      "teacherName": "MR. PAT-IGEMOH EMMANUEL",
+      "rules": {
+        "ca1Max": 20,
+        "ca2Max": 20,
+        "examMax": 60,
+        "aggregateMode": "template_broadsheet"
+      },
+      "subjects": [
+        "subj-1",
+        "subj-2",
+        "subj-3",
+        "subj-4",
+        "subj-5",
+        "subj-6",
+        "subj-7",
+        "subj-8",
+        "subj-9",
+        "subj-10",
+        "subj-11",
+        "subj-12",
+        "subj-13",
+        "subj-14",
+        "subj-16",
+        "subj-17",
+        "subj-15"
+      ],
+      "createdDate": "2026-10-14T10:17:25.297Z"
+    }
+  ],
+  "subjects": [
+    {
+      "id": "subj-1",
+      "name": "ENGLISH LANGUAGE",
+      "code": "ENG"
+    },
+    {
+      "id": "subj-2",
+      "name": "LITERATURE",
+      "code": "LIT"
+    },
+    {
+      "id": "subj-3",
+      "name": "MATHEMATICS",
+      "code": "MTH"
+    },
+    {
+      "id": "subj-4",
+      "name": "BASIC SCIENCE",
+      "code": "BSC"
+    },
+    {
+      "id": "subj-5",
+      "name": "BASIC TECHNOLOGY",
+      "code": "BTC"
+    },
+    {
+      "id": "subj-6",
+      "name": "COMPUTER SCIENCE",
+      "code": "COM"
+    },
+    {
+      "id": "subj-7",
+      "name": "P.H.E",
+      "code": "PHE"
+    },
+    {
+      "id": "subj-8",
+      "name": "HOME ECONOMICS",
+      "code": "HEC"
+    },
+    {
+      "id": "subj-9",
+      "name": "AGRIC.SCIENCE",
+      "code": "AGR"
+    },
+    {
+      "id": "subj-10",
+      "name": "C.R.S",
+      "code": "CRS"
+    },
+    {
+      "id": "subj-11",
+      "name": "SOCIAL STUDIES",
+      "code": "SOS"
+    },
+    {
+      "id": "subj-12",
+      "name": "CIVIC EDUCATION",
+      "code": "CIV"
+    },
+    {
+      "id": "subj-13",
+      "name": "SECURITY EDUCATION",
+      "code": "SEC"
+    },
+    {
+      "id": "subj-14",
+      "name": "BUSINESS STUDIES",
+      "code": "BUS"
+    },
+    {
+      "id": "subj-15",
+      "name": "HISTORY",
+      "code": "HIS"
+    },
+    {
+      "id": "subj-16",
+      "name": "YORUBA",
+      "code": "YOR"
+    },
+    {
+      "id": "subj-17",
+      "name": "FRENCH",
+      "code": "FRE"
+    }
+  ],
+  "students": [
+    {
+      "id": "stu-1",
+      "classId": "class-jss1-sample",
+      "name": "AGBOLUAYE FATHIA",
+      "gender": "F",
+      "admissionNo": "LCC/24/001",
+      "term1Total": 1071,
+      "term2Total": null
+    },
+    {
+      "id": "stu-2",
+      "classId": "class-jss1-sample",
+      "name": "AJULOOPIN OLUWADARASIMI",
+      "gender": "F",
+      "admissionNo": "LCC/24/002",
+      "term1Total": 1268,
+      "term2Total": null
+    },
+    {
+      "id": "stu-3",
+      "classId": "class-jss1-sample",
+      "name": "AKINTUNDE AYOMIDE HANOT",
+      "gender": "M",
+      "admissionNo": "LCC/24/003",
+      "term1Total": 818,
+      "term2Total": null
+    },
+    {
+      "id": "stu-4",
+      "classId": "class-jss1-sample",
+      "name": "ALASHE SEKUNMIDAYO",
+      "gender": "M",
+      "admissionNo": "LCC/24/004",
+      "term1Total": 1326,
+      "term2Total": null
+    },
+    {
+      "id": "stu-5",
+      "classId": "class-jss1-sample",
+      "name": "ANTHONY BRIGHT",
+      "gender": "M",
+      "admissionNo": "LCC/24/005",
+      "term1Total": null,
+      "term2Total": null
+    },
+    {
+      "id": "stu-6",
+      "classId": "class-jss1-sample",
+      "name": "ASEKOMHE OSHIOKHA",
+      "gender": "M",
+      "admissionNo": "LCC/24/006",
+      "term1Total": 1160,
+      "term2Total": null
+    },
+    {
+      "id": "stu-7",
+      "classId": "class-jss1-sample",
+      "name": "DAUDA RASHIDAT",
+      "gender": "F",
+      "admissionNo": "LCC/24/007",
+      "term1Total": 1283,
+      "term2Total": null
+    },
+    {
+      "id": "stu-8",
+      "classId": "class-jss1-sample",
+      "name": "EDEKHE ANTHONIA",
+      "gender": "F",
+      "admissionNo": "LCC/24/008",
+      "term1Total": 1165,
+      "term2Total": null
+    },
+    {
+      "id": "stu-9",
+      "classId": "class-jss1-sample",
+      "name": "IKEDIUBA EMMANUEL",
+      "gender": "M",
+      "admissionNo": "LCC/24/009",
+      "term1Total": 1232,
+      "term2Total": null
+    },
+    {
+      "id": "stu-10",
+      "classId": "class-jss1-sample",
+      "name": "OGUNNAIKE OLUWANIFESIMI",
+      "gender": "F",
+      "admissionNo": "LCC/24/010",
+      "term1Total": 1169,
+      "term2Total": null
+    },
+    {
+      "id": "stu-11",
+      "classId": "class-jss1-sample",
+      "name": "OLASUNBOYE MARVELLOUS",
+      "gender": "M",
+      "admissionNo": "LCC/24/011",
+      "term1Total": 1164,
+      "term2Total": null
+    },
+    {
+      "id": "stu-12",
+      "classId": "class-jss1-sample",
+      "name": "OMIYALE ESTHER",
+      "gender": "F",
+      "admissionNo": "LCC/24/012",
+      "term1Total": 1415,
+      "term2Total": null
+    },
+    {
+      "id": "stu-13",
+      "classId": "class-jss1-sample",
+      "name": "ONAH CHUKWUEMEKA",
+      "gender": "M",
+      "admissionNo": "LCC/24/013",
+      "term1Total": 1198,
+      "term2Total": null
+    },
+    {
+      "id": "stu-14",
+      "classId": "class-jss1-sample",
+      "name": "ONYEMA JULIET",
+      "gender": "F",
+      "admissionNo": "LCC/24/014",
+      "term1Total": 1372,
+      "term2Total": null
+    },
+    {
+      "id": "stu-15",
+      "classId": "class-jss1-sample",
+      "name": "OTIKO DESTINY",
+      "gender": "M",
+      "admissionNo": "LCC/24/015",
+      "term1Total": 1313,
+      "term2Total": null
+    },
+    {
+      "id": "stu-16",
+      "classId": "class-jss1-sample",
+      "name": "OYEBADE OLUWADARASIMI",
+      "gender": "M",
+      "admissionNo": "LCC/24/016",
+      "term1Total": 905,
+      "term2Total": null
+    },
+    {
+      "id": "stu-17",
+      "classId": "class-jss1-sample",
+      "name": "SALAMI OLUWADAMILARE",
+      "gender": "M",
+      "admissionNo": "LCC/24/017",
+      "term1Total": 1334,
+      "term2Total": null
+    },
+    {
+      "id": "stu-18",
+      "classId": "class-jss1-sample",
+      "name": "TEMITOPE PEACE",
+      "gender": "F",
+      "admissionNo": "LCC/24/018",
+      "term1Total": 1399,
+      "term2Total": null
+    },
+    {
+      "id": "stu-19",
+      "classId": "class-jss1-sample",
+      "name": "TIAMIYU IREMIDE",
+      "gender": "M",
+      "admissionNo": "LCC/24/019",
+      "term1Total": 985,
+      "term2Total": null
+    },
+    {
+      "id": "stu-20",
+      "classId": "class-jss1-sample",
+      "name": "YUSUF HASSAN",
+      "gender": "M",
+      "admissionNo": "LCC/24/020",
+      "term1Total": 1433,
+      "term2Total": null
+    }
+  ],
+  "scores": {
+    "stu-1": {
+      "subj-1": {
+        "ca1": 12,
+        "ca2": 8,
+        "exam": 30,
+        "isExempt": false
+      },
+      "subj-2": {
+        "ca1": 9,
+        "ca2": 19,
+        "exam": 20,
+        "isExempt": false
+      },
+      "subj-3": {
+        "ca1": 13,
+        "ca2": 13,
+        "exam": 26,
+        "isExempt": false
+      },
+      "subj-4": {
+        "ca1": 18,
+        "ca2": 15,
+        "exam": 36,
+        "isExempt": false
+      },
+      "subj-5": {
+        "ca1": 19,
+        "ca2": 19,
+        "exam": 44,
+        "isExempt": false
+      },
+      "subj-6": {
+        "ca1": 10,
+        "ca2": 13,
+        "exam": 40,
+        "isExempt": false
+      },
+      "subj-7": {
+        "ca1": 16,
+        "ca2": 20,
+        "exam": 40,
+        "isExempt": false
+      },
+      "subj-8": {
+        "ca1": 20,
+        "ca2": 10,
+        "exam": 50,
+        "isExempt": false
+      },
+      "subj-9": {
+        "ca1": 15,
+        "ca2": 15,
+        "exam": 36,
+        "isExempt": false
+      },
+      "subj-10": {
+        "ca1": null,
+        "ca2": null,
+        "exam": null,
+        "isExempt": true
+      },
+      "subj-11": {
+        "ca1": 18,
+        "ca2": 18,
+        "exam": 34,
+        "isExempt": false
+      },
+      "subj-12": {
+        "ca1": 14,
+        "ca2": 12,
+        "exam": 34,
+        "isExempt": false
+      },
+      "subj-13": {
+        "ca1": 11,
+        "ca2": 15,
+        "exam": 37,
+        "isExempt": false
+      },
+      "subj-14": {
+        "ca1": 19,
+        "ca2": 19,
+        "exam": 23,
+        "isExempt": false
+      },
+      "subj-15": {
+        "ca1": 11,
+        "ca2": 20,
+        "exam": 42,
+        "isExempt": false
+      },
+      "subj-16": {
+        "ca1": 17,
+        "ca2": 20,
+        "exam": 42,
+        "isExempt": false
+      },
+      "subj-17": {
+        "ca1": 16,
+        "ca2": 16,
+        "exam": 56,
+        "isExempt": false
+      }
+    },
+    "stu-2": {
+      "subj-1": {
+        "ca1": 14,
+        "ca2": 14,
+        "exam": 41,
+        "isExempt": false
+      },
+      "subj-2": {
+        "ca1": 19,
+        "ca2": 14,
+        "exam": 37,
+        "isExempt": false
+      },
+      "subj-3": {
+        "ca1": 14,
+        "ca2": 14,
+        "exam": 46,
+        "isExempt": false
+      },
+      "subj-4": {
+        "ca1": 20,
+        "ca2": 20,
+        "exam": 38,
+        "isExempt": false
+      },
+      "subj-5": {
+        "ca1": 20,
+        "ca2": 20,
+        "exam": 53,
+        "isExempt": false
+      },
+      "subj-6": {
+        "ca1": 10,
+        "ca2": 13,
+        "exam": 39,
+        "isExempt": false
+      },
+      "subj-7": {
+        "ca1": 16,
+        "ca2": 20,
+        "exam": 42,
+        "isExempt": false
+      },
+      "subj-8": {
+        "ca1": 20,
+        "ca2": 18,
+        "exam": 57,
+        "isExempt": false
+      },
+      "subj-9": {
+        "ca1": 20,
+        "ca2": 20,
+        "exam": 46,
+        "isExempt": false
+      },
+      "subj-10": {
+        "ca1": 14,
+        "ca2": 16,
+        "exam": 48,
+        "isExempt": false
+      },
+      "subj-11": {
+        "ca1": 18,
+        "ca2": 18,
+        "exam": 46,
+        "isExempt": false
+      },
+      "subj-12": {
+        "ca1": 16,
+        "ca2": 16,
+        "exam": 38,
+        "isExempt": false
+      },
+      "subj-13": {
+        "ca1": 17,
+        "ca2": 19,
+        "exam": 53,
+        "isExempt": false
+      },
+      "subj-14": {
+        "ca1": 19,
+        "ca2": 19,
+        "exam": 46,
+        "isExempt": false
+      },
+      "subj-15": {
+        "ca1": 20,
+        "ca2": 16,
+        "exam": 52,
+        "isExempt": false
+      },
+      "subj-16": {
+        "ca1": 17,
+        "ca2": 20,
+        "exam": 46,
+        "isExempt": false
+      },
+      "subj-17": {
+        "ca1": 16,
+        "ca2": 16,
+        "exam": 55,
+        "isExempt": false
+      }
+    },
+    "stu-3": {
+      "subj-1": {
+        "ca1": 10,
+        "ca2": 6,
+        "exam": 19,
+        "isExempt": false
+      },
+      "subj-2": {
+        "ca1": 10,
+        "ca2": 3,
+        "exam": 24,
+        "isExempt": false
+      },
+      "subj-3": {
+        "ca1": 14,
+        "ca2": 14,
+        "exam": 37,
+        "isExempt": false
+      },
+      "subj-4": {
+        "ca1": 12,
+        "ca2": 16,
+        "exam": 22,
+        "isExempt": false
+      },
+      "subj-5": {
+        "ca1": 19,
+        "ca2": 19,
+        "exam": 45,
+        "isExempt": false
+      },
+      "subj-6": {
+        "ca1": 12,
+        "ca2": 10,
+        "exam": 26,
+        "isExempt": false
+      },
+      "subj-7": {
+        "ca1": 10,
+        "ca2": 20,
+        "exam": 38,
+        "isExempt": false
+      },
+      "subj-8": {
+        "ca1": 20,
+        "ca2": 10,
+        "exam": 60,
+        "isExempt": false
+      },
+      "subj-9": {
+        "ca1": 10,
+        "ca2": 15,
+        "exam": 32,
+        "isExempt": false
+      },
+      "subj-10": {
+        "ca1": null,
+        "ca2": null,
+        "exam": null,
+        "isExempt": true
+      },
+      "subj-11": {
+        "ca1": 10,
+        "ca2": 10,
+        "exam": 23,
+        "isExempt": false
+      },
+      "subj-12": {
+        "ca1": 14,
+        "ca2": 14,
+        "exam": 34,
+        "isExempt": false
+      },
+      "subj-13": {
+        "ca1": 11,
+        "ca2": 18,
+        "exam": 40,
+        "isExempt": false
+      },
+      "subj-14": {
+        "ca1": 17,
+        "ca2": 17,
+        "exam": 27,
+        "isExempt": false
+      },
+      "subj-15": {
+        "ca1": 12,
+        "ca2": 19,
+        "exam": 43,
+        "isExempt": false
+      },
+      "subj-16": {
+        "ca1": 11,
+        "ca2": 12,
+        "exam": 26,
+        "isExempt": false
+      },
+      "subj-17": {
+        "ca1": 12,
+        "ca2": 12,
+        "exam": 56,
+        "isExempt": false
+      }
+    },
+    "stu-4": {
+      "subj-1": {
+        "ca1": 17,
+        "ca2": 11,
+        "exam": 14,
+        "isExempt": false
+      },
+      "subj-2": {
+        "ca1": 17,
+        "ca2": 13,
+        "exam": 40,
+        "isExempt": false
+      },
+      "subj-3": {
+        "ca1": 14,
+        "ca2": 14,
+        "exam": 31,
+        "isExempt": false
+      },
+      "subj-4": {
+        "ca1": 20,
+        "ca2": 20,
+        "exam": 46,
+        "isExempt": false
+      },
+      "subj-5": {
+        "ca1": 20,
+        "ca2": 20,
+        "exam": 53,
+        "isExempt": false
+      },
+      "subj-6": {
+        "ca1": 10,
+        "ca2": 16,
+        "exam": 47,
+        "isExempt": false
+      },
+      "subj-7": {
+        "ca1": 16,
+        "ca2": 20,
+        "exam": 52,
+        "isExempt": false
+      },
+      "subj-8": {
+        "ca1": 20,
+        "ca2": 15,
+        "exam": 50,
+        "isExempt": false
+      },
+      "subj-9": {
+        "ca1": 19,
+        "ca2": 20,
+        "exam": 48,
+        "isExempt": false
+      },
+      "subj-10": {
+        "ca1": 14,
+        "ca2": 20,
+        "exam": 50,
+        "isExempt": false
+      },
+      "subj-11": {
+        "ca1": 20,
+        "ca2": 17,
+        "exam": 44,
+        "isExempt": false
+      },
+      "subj-12": {
+        "ca1": 19,
+        "ca2": 17,
+        "exam": 42,
+        "isExempt": false
+      },
+      "subj-13": {
+        "ca1": 20,
+        "ca2": 20,
+        "exam": 52,
+        "isExempt": false
+      },
+      "subj-14": {
+        "ca1": 19,
+        "ca2": 19,
+        "exam": 43,
+        "isExempt": false
+      },
+      "subj-15": {
+        "ca1": 12,
+        "ca2": 20,
+        "exam": 44,
+        "isExempt": false
+      },
+      "subj-16": {
+        "ca1": 17,
+        "ca2": 20,
+        "exam": 38,
+        "isExempt": false
+      },
+      "subj-17": {
+        "ca1": 12,
+        "ca2": 12,
+        "exam": 56,
+        "isExempt": false
+      }
+    },
+    "stu-5": {
+      "subj-1": {
+        "ca1": 10,
+        "ca2": 10,
+        "exam": 33,
+        "isExempt": false
+      },
+      "subj-2": {
+        "ca1": 11,
+        "ca2": 8,
+        "exam": 33,
+        "isExempt": false
+      },
+      "subj-3": {
+        "ca1": 12,
+        "ca2": 12,
+        "exam": 35,
+        "isExempt": false
+      },
+      "subj-4": {
+        "ca1": 17,
+        "ca2": 20,
+        "exam": 30,
+        "isExempt": false
+      },
+      "subj-5": {
+        "ca1": 20,
+        "ca2": 20,
+        "exam": 46,
+        "isExempt": false
+      },
+      "subj-6": {
+        "ca1": 13,
+        "ca2": 12,
+        "exam": 36,
+        "isExempt": false
+      },
+      "subj-7": {
+        "ca1": 13,
+        "ca2": 20,
+        "exam": 48,
+        "isExempt": false
+      },
+      "subj-8": {
+        "ca1": 20,
+        "ca2": 15,
+        "exam": 58,
+        "isExempt": false
+      },
+      "subj-9": {
+        "ca1": 20,
+        "ca2": 16,
+        "exam": 34,
+        "isExempt": false
+      },
+      "subj-10": {
+        "ca1": 12,
+        "ca2": 19,
+        "exam": 49,
+        "isExempt": false
+      },
+      "subj-11": {
+        "ca1": 17,
+        "ca2": 18,
+        "exam": 42,
+        "isExempt": false
+      },
+      "subj-12": {
+        "ca1": 16,
+        "ca2": 12,
+        "exam": 40,
+        "isExempt": false
+      },
+      "subj-13": {
+        "ca1": 18,
+        "ca2": 14,
+        "exam": 46,
+        "isExempt": false
+      },
+      "subj-14": {
+        "ca1": 17,
+        "ca2": 17,
+        "exam": 27,
+        "isExempt": false
+      },
+      "subj-15": {
+        "ca1": 14,
+        "ca2": 20,
+        "exam": 48,
+        "isExempt": false
+      },
+      "subj-16": {
+        "ca1": 13,
+        "ca2": 14,
+        "exam": 44,
+        "isExempt": false
+      },
+      "subj-17": {
+        "ca1": 18,
+        "ca2": 18,
+        "exam": 54,
+        "isExempt": false
+      }
+    },
+    "stu-6": {
+      "subj-1": {
+        "ca1": 13,
+        "ca2": 9,
+        "exam": 30,
+        "isExempt": false
+      },
+      "subj-2": {
+        "ca1": 17,
+        "ca2": 10,
+        "exam": 32,
+        "isExempt": false
+      },
+      "subj-3": {
+        "ca1": 18,
+        "ca2": 18,
+        "exam": 52,
+        "isExempt": false
+      },
+      "subj-4": {
+        "ca1": 19,
+        "ca2": 18,
+        "exam": 51,
+        "isExempt": false
+      },
+      "subj-5": {
+        "ca1": 20,
+        "ca2": 20,
+        "exam": 45,
+        "isExempt": false
+      },
+      "subj-6": {
+        "ca1": 10,
+        "ca2": 10,
+        "exam": 31,
+        "isExempt": false
+      },
+      "subj-7": {
+        "ca1": 16,
+        "ca2": 20,
+        "exam": 42,
+        "isExempt": false
+      },
+      "subj-8": {
+        "ca1": 20,
+        "ca2": 16,
+        "exam": 58,
+        "isExempt": false
+      },
+      "subj-9": {
+        "ca1": 20,
+        "ca2": 18,
+        "exam": 55,
+        "isExempt": false
+      },
+      "subj-10": {
+        "ca1": 10,
+        "ca2": 16,
+        "exam": 47,
+        "isExempt": false
+      },
+      "subj-11": {
+        "ca1": 18,
+        "ca2": 17,
+        "exam": 48,
+        "isExempt": false
+      },
+      "subj-12": {
+        "ca1": 18,
+        "ca2": 18,
+        "exam": 48,
+        "isExempt": false
+      },
+      "subj-13": {
+        "ca1": 18,
+        "ca2": 19,
+        "exam": 49,
+        "isExempt": false
+      },
+      "subj-14": {
+        "ca1": 12,
+        "ca2": 11,
+        "exam": 41,
+        "isExempt": false
+      },
+      "subj-15": {
+        "ca1": 15,
+        "ca2": 20,
+        "exam": 50,
+        "isExempt": false
+      },
+      "subj-16": {
+        "ca1": 14,
+        "ca2": 18,
+        "exam": 23,
+        "isExempt": false
+      },
+      "subj-17": {
+        "ca1": 16,
+        "ca2": 16,
+        "exam": 52,
+        "isExempt": false
+      }
+    },
+    "stu-7": {
+      "subj-1": {
+        "ca1": 14,
+        "ca2": 15,
+        "exam": 46,
+        "isExempt": false
+      },
+      "subj-2": {
+        "ca1": 20,
+        "ca2": 18,
+        "exam": 46,
+        "isExempt": false
+      },
+      "subj-3": {
+        "ca1": 17,
+        "ca2": 17,
+        "exam": 49,
+        "isExempt": false
+      },
+      "subj-4": {
+        "ca1": 20,
+        "ca2": 20,
+        "exam": 47,
+        "isExempt": false
+      },
+      "subj-5": {
+        "ca1": 20,
+        "ca2": 20,
+        "exam": 54,
+        "isExempt": false
+      },
+      "subj-6": {
+        "ca1": 20,
+        "ca2": 17,
+        "exam": 50,
+        "isExempt": false
+      },
+      "subj-7": {
+        "ca1": 16,
+        "ca2": 20,
+        "exam": 56,
+        "isExempt": false
+      },
+      "subj-8": {
+        "ca1": 20,
+        "ca2": 20,
+        "exam": 58,
+        "isExempt": false
+      },
+      "subj-9": {
+        "ca1": 20,
+        "ca2": 20,
+        "exam": 51,
+        "isExempt": false
+      },
+      "subj-10": {
+        "ca1": null,
+        "ca2": null,
+        "exam": null,
+        "isExempt": true
+      },
+      "subj-11": {
+        "ca1": 18,
+        "ca2": 17,
+        "exam": 54,
+        "isExempt": false
+      },
+      "subj-12": {
+        "ca1": 20,
+        "ca2": 18,
+        "exam": 52,
+        "isExempt": false
+      },
+      "subj-13": {
+        "ca1": 14,
+        "ca2": 20,
+        "exam": 48,
+        "isExempt": false
+      },
+      "subj-14": {
+        "ca1": 17,
+        "ca2": 18,
+        "exam": 60,
+        "isExempt": false
+      },
+      "subj-15": {
+        "ca1": 14,
+        "ca2": 20,
+        "exam": 48,
+        "isExempt": false
+      },
+      "subj-16": {
+        "ca1": 17,
+        "ca2": 20,
+        "exam": 50,
+        "isExempt": false
+      },
+      "subj-17": {
+        "ca1": 13,
+        "ca2": 13,
+        "exam": 57,
+        "isExempt": false
+      }
+    },
+    "stu-8": {
+      "subj-1": {
+        "ca1": 13,
+        "ca2": 8,
+        "exam": 30,
+        "isExempt": false
+      },
+      "subj-2": {
+        "ca1": 16,
+        "ca2": 16,
+        "exam": 36,
+        "isExempt": false
+      },
+      "subj-3": {
+        "ca1": 15,
+        "ca2": 15,
+        "exam": 45,
+        "isExempt": false
+      },
+      "subj-4": {
+        "ca1": 16,
+        "ca2": 18,
+        "exam": 41,
+        "isExempt": false
+      },
+      "subj-5": {
+        "ca1": 19,
+        "ca2": 19,
+        "exam": 42,
+        "isExempt": false
+      },
+      "subj-6": {
+        "ca1": 10,
+        "ca2": 12,
+        "exam": 35,
+        "isExempt": false
+      },
+      "subj-7": {
+        "ca1": 16,
+        "ca2": 20,
+        "exam": 48,
+        "isExempt": false
+      },
+      "subj-8": {
+        "ca1": 0,
+        "ca2": 12,
+        "exam": 51,
+        "isExempt": false
+      },
+      "subj-9": {
+        "ca1": 18,
+        "ca2": 16,
+        "exam": 32,
+        "isExempt": false
+      },
+      "subj-10": {
+        "ca1": 15,
+        "ca2": 15,
+        "exam": 45,
+        "isExempt": false
+      },
+      "subj-11": {
+        "ca1": 18,
+        "ca2": 18,
+        "exam": 40,
+        "isExempt": false
+      },
+      "subj-12": {
+        "ca1": 16,
+        "ca2": 16,
+        "exam": 44,
+        "isExempt": false
+      },
+      "subj-13": {
+        "ca1": 15,
+        "ca2": 18,
+        "exam": 48,
+        "isExempt": false
+      },
+      "subj-14": {
+        "ca1": 19,
+        "ca2": 20,
+        "exam": 40,
+        "isExempt": false
+      },
+      "subj-15": {
+        "ca1": 13,
+        "ca2": 19,
+        "exam": 45,
+        "isExempt": false
+      },
+      "subj-16": {
+        "ca1": 12,
+        "ca2": 16,
+        "exam": 32,
+        "isExempt": false
+      },
+      "subj-17": {
+        "ca1": 17,
+        "ca2": 17,
+        "exam": 58,
+        "isExempt": false
+      }
+    },
+    "stu-9": {
+      "subj-1": {
+        "ca1": 11,
+        "ca2": 11,
+        "exam": 31,
+        "isExempt": false
+      },
+      "subj-2": {
+        "ca1": 15,
+        "ca2": 11,
+        "exam": 26,
+        "isExempt": false
+      },
+      "subj-3": {
+        "ca1": 8,
+        "ca2": 8,
+        "exam": 34,
+        "isExempt": false
+      },
+      "subj-4": {
+        "ca1": 19,
+        "ca2": 20,
+        "exam": 34,
+        "isExempt": false
+      },
+      "subj-5": {
+        "ca1": 20,
+        "ca2": 20,
+        "exam": 44,
+        "isExempt": false
+      },
+      "subj-6": {
+        "ca1": 14,
+        "ca2": 14,
+        "exam": 41,
+        "isExempt": false
+      },
+      "subj-7": {
+        "ca1": 16,
+        "ca2": 20,
+        "exam": 46,
+        "isExempt": false
+      },
+      "subj-8": {
+        "ca1": 20,
+        "ca2": 12,
+        "exam": 60,
+        "isExempt": false
+      },
+      "subj-9": {
+        "ca1": 20,
+        "ca2": 20,
+        "exam": 52,
+        "isExempt": false
+      },
+      "subj-10": {
+        "ca1": 16,
+        "ca2": 18,
+        "exam": 48,
+        "isExempt": false
+      },
+      "subj-11": {
+        "ca1": 19,
+        "ca2": 19,
+        "exam": 42,
+        "isExempt": false
+      },
+      "subj-12": {
+        "ca1": 17,
+        "ca2": 18,
+        "exam": 45,
+        "isExempt": false
+      },
+      "subj-13": {
+        "ca1": 19,
+        "ca2": 20,
+        "exam": 46,
+        "isExempt": false
+      },
+      "subj-14": {
+        "ca1": 19,
+        "ca2": 19,
+        "exam": 35,
+        "isExempt": false
+      },
+      "subj-15": {
+        "ca1": 13,
+        "ca2": 19,
+        "exam": 45,
+        "isExempt": false
+      },
+      "subj-16": {
+        "ca1": 14,
+        "ca2": 20,
+        "exam": 33,
+        "isExempt": false
+      },
+      "subj-17": {
+        "ca1": 17,
+        "ca2": 17,
+        "exam": 50,
+        "isExempt": false
+      }
+    },
+    "stu-10": {
+      "subj-1": {
+        "ca1": 10,
+        "ca2": 10,
+        "exam": 30,
+        "isExempt": false
+      },
+      "subj-2": {
+        "ca1": 10,
+        "ca2": 11,
+        "exam": 40,
+        "isExempt": false
+      },
+      "subj-3": {
+        "ca1": 16,
+        "ca2": 16,
+        "exam": 37,
+        "isExempt": false
+      },
+      "subj-4": {
+        "ca1": 18,
+        "ca2": 18,
+        "exam": 38,
+        "isExempt": false
+      },
+      "subj-5": {
+        "ca1": 20,
+        "ca2": 20,
+        "exam": 44,
+        "isExempt": false
+      },
+      "subj-6": {
+        "ca1": 16,
+        "ca2": 11,
+        "exam": 34,
+        "isExempt": false
+      },
+      "subj-7": {
+        "ca1": 15,
+        "ca2": 20,
+        "exam": 48,
+        "isExempt": false
+      },
+      "subj-8": {
+        "ca1": 20,
+        "ca2": 17,
+        "exam": 60,
+        "isExempt": false
+      },
+      "subj-9": {
+        "ca1": 20,
+        "ca2": 15,
+        "exam": 30,
+        "isExempt": false
+      },
+      "subj-10": {
+        "ca1": 16,
+        "ca2": 19,
+        "exam": 43,
+        "isExempt": false
+      },
+      "subj-11": {
+        "ca1": 17,
+        "ca2": 17,
+        "exam": 34,
+        "isExempt": false
+      },
+      "subj-12": {
+        "ca1": 20,
+        "ca2": 17,
+        "exam": 43,
+        "isExempt": false
+      },
+      "subj-13": {
+        "ca1": 14,
+        "ca2": 19,
+        "exam": 47,
+        "isExempt": false
+      },
+      "subj-14": {
+        "ca1": 10,
+        "ca2": 10,
+        "exam": 48,
+        "isExempt": false
+      },
+      "subj-15": {
+        "ca1": 20,
+        "ca2": 14,
+        "exam": 48,
+        "isExempt": false
+      },
+      "subj-16": {
+        "ca1": 13,
+        "ca2": 12,
+        "exam": 42,
+        "isExempt": false
+      },
+      "subj-17": {
+        "ca1": 15,
+        "ca2": 15,
+        "exam": 37,
+        "isExempt": false
+      }
+    },
+    "stu-11": {
+      "subj-1": {
+        "ca1": 13,
+        "ca2": 10,
+        "exam": 40,
+        "isExempt": false
+      },
+      "subj-2": {
+        "ca1": 17,
+        "ca2": 10,
+        "exam": 42,
+        "isExempt": false
+      },
+      "subj-3": {
+        "ca1": 14,
+        "ca2": 14,
+        "exam": 38,
+        "isExempt": false
+      },
+      "subj-4": {
+        "ca1": 15,
+        "ca2": 20,
+        "exam": 36,
+        "isExempt": false
+      },
+      "subj-5": {
+        "ca1": 20,
+        "ca2": 20,
+        "exam": 52,
+        "isExempt": false
+      },
+      "subj-6": {
+        "ca1": 10,
+        "ca2": 15,
+        "exam": 45,
+        "isExempt": false
+      },
+      "subj-7": {
+        "ca1": 10,
+        "ca2": 20,
+        "exam": 45,
+        "isExempt": false
+      },
+      "subj-8": {
+        "ca1": 0,
+        "ca2": 5,
+        "exam": 60,
+        "isExempt": false
+      },
+      "subj-9": {
+        "ca1": 18,
+        "ca2": 20,
+        "exam": 52,
+        "isExempt": false
+      },
+      "subj-10": {
+        "ca1": 19,
+        "ca2": 15,
+        "exam": 49,
+        "isExempt": false
+      },
+      "subj-11": {
+        "ca1": 15,
+        "ca2": 14,
+        "exam": 38,
+        "isExempt": false
+      },
+      "subj-12": {
+        "ca1": 16,
+        "ca2": 16,
+        "exam": 38,
+        "isExempt": false
+      },
+      "subj-13": {
+        "ca1": 16,
+        "ca2": 18,
+        "exam": 44,
+        "isExempt": false
+      },
+      "subj-14": {
+        "ca1": 19,
+        "ca2": 18,
+        "exam": 43,
+        "isExempt": false
+      },
+      "subj-15": {
+        "ca1": 15,
+        "ca2": 20,
+        "exam": 50,
+        "isExempt": false
+      },
+      "subj-16": {
+        "ca1": 12,
+        "ca2": 12,
+        "exam": 41,
+        "isExempt": false
+      },
+      "subj-17": {
+        "ca1": 15,
+        "ca2": 15,
+        "exam": 50,
+        "isExempt": false
+      }
+    },
+    "stu-12": {
+      "subj-1": {
+        "ca1": 14,
+        "ca2": 12,
+        "exam": 34,
+        "isExempt": false
+      },
+      "subj-2": {
+        "ca1": 19,
+        "ca2": 19,
+        "exam": 50,
+        "isExempt": false
+      },
+      "subj-3": {
+        "ca1": 15,
+        "ca2": 15,
+        "exam": 44,
+        "isExempt": false
+      },
+      "subj-4": {
+        "ca1": 20,
+        "ca2": 20,
+        "exam": 43,
+        "isExempt": false
+      },
+      "subj-5": {
+        "ca1": 20,
+        "ca2": 20,
+        "exam": 54,
+        "isExempt": false
+      },
+      "subj-6": {
+        "ca1": 15,
+        "ca2": 18,
+        "exam": 54,
+        "isExempt": false
+      },
+      "subj-7": {
+        "ca1": 16,
+        "ca2": 20,
+        "exam": 54,
+        "isExempt": false
+      },
+      "subj-8": {
+        "ca1": 20,
+        "ca2": 15,
+        "exam": 56,
+        "isExempt": false
+      },
+      "subj-9": {
+        "ca1": 20,
+        "ca2": 20,
+        "exam": 50,
+        "isExempt": false
+      },
+      "subj-10": {
+        "ca1": 14,
+        "ca2": 20,
+        "exam": 49,
+        "isExempt": false
+      },
+      "subj-11": {
+        "ca1": 19,
+        "ca2": 19,
+        "exam": 52,
+        "isExempt": false
+      },
+      "subj-12": {
+        "ca1": 20,
+        "ca2": 18,
+        "exam": 52,
+        "isExempt": false
+      },
+      "subj-13": {
+        "ca1": 20,
+        "ca2": 18,
+        "exam": 52,
+        "isExempt": false
+      },
+      "subj-14": {
+        "ca1": 19,
+        "ca2": 19,
+        "exam": 48,
+        "isExempt": false
+      },
+      "subj-15": {
+        "ca1": 18,
+        "ca2": 20,
+        "exam": 56,
+        "isExempt": false
+      },
+      "subj-16": {
+        "ca1": 17,
+        "ca2": 14,
+        "exam": 41,
+        "isExempt": false
+      },
+      "subj-17": {
+        "ca1": 17,
+        "ca2": 17,
+        "exam": 58,
+        "isExempt": false
+      }
+    },
+    "stu-13": {
+      "subj-1": {
+        "ca1": 10,
+        "ca2": 10,
+        "exam": 35,
+        "isExempt": false
+      },
+      "subj-2": {
+        "ca1": 16,
+        "ca2": 13,
+        "exam": 40,
+        "isExempt": false
+      },
+      "subj-3": {
+        "ca1": 9,
+        "ca2": 9,
+        "exam": 36,
+        "isExempt": false
+      },
+      "subj-4": {
+        "ca1": 10,
+        "ca2": 18,
+        "exam": 36,
+        "isExempt": false
+      },
+      "subj-5": {
+        "ca1": 20,
+        "ca2": 20,
+        "exam": 46,
+        "isExempt": false
+      },
+      "subj-6": {
+        "ca1": 11,
+        "ca2": 10,
+        "exam": 26,
+        "isExempt": false
+      },
+      "subj-7": {
+        "ca1": 15,
+        "ca2": 20,
+        "exam": 44,
+        "isExempt": false
+      },
+      "subj-8": {
+        "ca1": 20,
+        "ca2": 10,
+        "exam": 60,
+        "isExempt": false
+      },
+      "subj-9": {
+        "ca1": 18,
+        "ca2": 16,
+        "exam": 50,
+        "isExempt": false
+      },
+      "subj-10": {
+        "ca1": 16,
+        "ca2": 16,
+        "exam": 54,
+        "isExempt": false
+      },
+      "subj-11": {
+        "ca1": 17,
+        "ca2": 17,
+        "exam": 42,
+        "isExempt": false
+      },
+      "subj-12": {
+        "ca1": 17,
+        "ca2": 16,
+        "exam": 44,
+        "isExempt": false
+      },
+      "subj-13": {
+        "ca1": 15,
+        "ca2": 18,
+        "exam": 48,
+        "isExempt": false
+      },
+      "subj-14": {
+        "ca1": 20,
+        "ca2": 19,
+        "exam": 47,
+        "isExempt": false
+      },
+      "subj-15": {
+        "ca1": 15,
+        "ca2": 20,
+        "exam": 50,
+        "isExempt": false
+      },
+      "subj-16": {
+        "ca1": 15,
+        "ca2": 16,
+        "exam": 22,
+        "isExempt": false
+      },
+      "subj-17": {
+        "ca1": 17,
+        "ca2": 17,
+        "exam": 56,
+        "isExempt": false
+      }
+    },
+    "stu-14": {
+      "subj-1": {
+        "ca1": 15,
+        "ca2": 12,
+        "exam": 43,
+        "isExempt": false
+      },
+      "subj-2": {
+        "ca1": 18,
+        "ca2": 13,
+        "exam": 44,
+        "isExempt": false
+      },
+      "subj-3": {
+        "ca1": 20,
+        "ca2": 20,
+        "exam": 52,
+        "isExempt": false
+      },
+      "subj-4": {
+        "ca1": 18,
+        "ca2": 20,
+        "exam": 52,
+        "isExempt": false
+      },
+      "subj-5": {
+        "ca1": 20,
+        "ca2": 20,
+        "exam": 58,
+        "isExempt": false
+      },
+      "subj-6": {
+        "ca1": 17,
+        "ca2": 16,
+        "exam": 47,
+        "isExempt": false
+      },
+      "subj-7": {
+        "ca1": 16,
+        "ca2": 20,
+        "exam": 52,
+        "isExempt": false
+      },
+      "subj-8": {
+        "ca1": 20,
+        "ca2": 14,
+        "exam": 58,
+        "isExempt": false
+      },
+      "subj-9": {
+        "ca1": 20,
+        "ca2": 20,
+        "exam": 51,
+        "isExempt": false
+      },
+      "subj-10": {
+        "ca1": 16,
+        "ca2": 18,
+        "exam": 52,
+        "isExempt": false
+      },
+      "subj-11": {
+        "ca1": 19,
+        "ca2": 19,
+        "exam": 44,
+        "isExempt": false
+      },
+      "subj-12": {
+        "ca1": 20,
+        "ca2": 18,
+        "exam": 51,
+        "isExempt": false
+      },
+      "subj-13": {
+        "ca1": 20,
+        "ca2": 20,
+        "exam": 46,
+        "isExempt": false
+      },
+      "subj-14": {
+        "ca1": 19,
+        "ca2": 18,
+        "exam": 46,
+        "isExempt": false
+      },
+      "subj-15": {
+        "ca1": 14,
+        "ca2": 20,
+        "exam": 48,
+        "isExempt": false
+      },
+      "subj-16": {
+        "ca1": 13,
+        "ca2": 12,
+        "exam": 30,
+        "isExempt": false
+      },
+      "subj-17": {
+        "ca1": 17,
+        "ca2": 17,
+        "exam": 56,
+        "isExempt": false
+      }
+    },
+    "stu-15": {
+      "subj-1": {
+        "ca1": 7,
+        "ca2": 14,
+        "exam": 45,
+        "isExempt": false
+      },
+      "subj-2": {
+        "ca1": 16,
+        "ca2": 13,
+        "exam": 32,
+        "isExempt": false
+      },
+      "subj-3": {
+        "ca1": 20,
+        "ca2": 20,
+        "exam": 35,
+        "isExempt": false
+      },
+      "subj-4": {
+        "ca1": 16,
+        "ca2": 18,
+        "exam": 44,
+        "isExempt": false
+      },
+      "subj-5": {
+        "ca1": 20,
+        "ca2": 20,
+        "exam": 51,
+        "isExempt": false
+      },
+      "subj-6": {
+        "ca1": 14,
+        "ca2": 17,
+        "exam": 51,
+        "isExempt": false
+      },
+      "subj-7": {
+        "ca1": 16,
+        "ca2": 20,
+        "exam": 42,
+        "isExempt": false
+      },
+      "subj-8": {
+        "ca1": 20,
+        "ca2": 15,
+        "exam": 60,
+        "isExempt": false
+      },
+      "subj-9": {
+        "ca1": 20,
+        "ca2": 18,
+        "exam": 48,
+        "isExempt": false
+      },
+      "subj-10": {
+        "ca1": 16,
+        "ca2": 14,
+        "exam": 51,
+        "isExempt": false
+      },
+      "subj-11": {
+        "ca1": 17,
+        "ca2": 18,
+        "exam": 50,
+        "isExempt": false
+      },
+      "subj-12": {
+        "ca1": 12,
+        "ca2": 17,
+        "exam": 42,
+        "isExempt": false
+      },
+      "subj-13": {
+        "ca1": 19,
+        "ca2": 20,
+        "exam": 52,
+        "isExempt": false
+      },
+      "subj-14": {
+        "ca1": 17,
+        "ca2": 18,
+        "exam": 52,
+        "isExempt": false
+      },
+      "subj-15": {
+        "ca1": 15,
+        "ca2": 20,
+        "exam": 50,
+        "isExempt": false
+      },
+      "subj-16": {
+        "ca1": 15,
+        "ca2": 20,
+        "exam": 35,
+        "isExempt": false
+      },
+      "subj-17": {
+        "ca1": 12,
+        "ca2": 12,
+        "exam": 56,
+        "isExempt": false
+      }
+    },
+    "stu-16": {
+      "subj-1": {
+        "ca1": 5,
+        "ca2": 8,
+        "exam": 26,
+        "isExempt": false
+      },
+      "subj-2": {
+        "ca1": 5,
+        "ca2": 8,
+        "exam": 20,
+        "isExempt": false
+      },
+      "subj-3": {
+        "ca1": 8,
+        "ca2": 8,
+        "exam": 34,
+        "isExempt": false
+      },
+      "subj-4": {
+        "ca1": 10,
+        "ca2": 10,
+        "exam": 32,
+        "isExempt": false
+      },
+      "subj-5": {
+        "ca1": 17,
+        "ca2": 17,
+        "exam": 33,
+        "isExempt": false
+      },
+      "subj-6": {
+        "ca1": 12,
+        "ca2": 4,
+        "exam": 12,
+        "isExempt": false
+      },
+      "subj-7": {
+        "ca1": 16,
+        "ca2": 20,
+        "exam": 32,
+        "isExempt": false
+      },
+      "subj-8": {
+        "ca1": 20,
+        "ca2": 12,
+        "exam": 60,
+        "isExempt": false
+      },
+      "subj-9": {
+        "ca1": 10,
+        "ca2": 10,
+        "exam": 23,
+        "isExempt": false
+      },
+      "subj-10": {
+        "ca1": 14,
+        "ca2": 18,
+        "exam": 34,
+        "isExempt": false
+      },
+      "subj-11": {
+        "ca1": 7,
+        "ca2": 8,
+        "exam": 27,
+        "isExempt": false
+      },
+      "subj-12": {
+        "ca1": 16,
+        "ca2": 16,
+        "exam": 44,
+        "isExempt": false
+      },
+      "subj-13": {
+        "ca1": 10,
+        "ca2": 6,
+        "exam": 26,
+        "isExempt": false
+      },
+      "subj-14": {
+        "ca1": 10,
+        "ca2": 10,
+        "exam": 14,
+        "isExempt": false
+      },
+      "subj-15": {
+        "ca1": 10,
+        "ca2": 10,
+        "exam": 30,
+        "isExempt": false
+      },
+      "subj-16": {
+        "ca1": 5,
+        "ca2": 16,
+        "exam": 18,
+        "isExempt": false
+      },
+      "subj-17": {
+        "ca1": 10,
+        "ca2": 10,
+        "exam": 30,
+        "isExempt": false
+      }
+    },
+    "stu-17": {
+      "subj-1": {
+        "ca1": 18,
+        "ca2": 9,
+        "exam": 42,
+        "isExempt": false
+      },
+      "subj-2": {
+        "ca1": 15,
+        "ca2": 13,
+        "exam": 37,
+        "isExempt": false
+      },
+      "subj-3": {
+        "ca1": 20,
+        "ca2": 20,
+        "exam": 30,
+        "isExempt": false
+      },
+      "subj-4": {
+        "ca1": 20,
+        "ca2": 20,
+        "exam": 47,
+        "isExempt": false
+      },
+      "subj-5": {
+        "ca1": 20,
+        "ca2": 20,
+        "exam": 46,
+        "isExempt": false
+      },
+      "subj-6": {
+        "ca1": 15,
+        "ca2": 17,
+        "exam": 52,
+        "isExempt": false
+      },
+      "subj-7": {
+        "ca1": 16,
+        "ca2": 20,
+        "exam": 48,
+        "isExempt": false
+      },
+      "subj-8": {
+        "ca1": 20,
+        "ca2": 15,
+        "exam": 60,
+        "isExempt": false
+      },
+      "subj-9": {
+        "ca1": 20,
+        "ca2": 20,
+        "exam": 43,
+        "isExempt": false
+      },
+      "subj-10": {
+        "ca1": 18,
+        "ca2": 20,
+        "exam": 53,
+        "isExempt": false
+      },
+      "subj-11": {
+        "ca1": 19,
+        "ca2": 19,
+        "exam": 46,
+        "isExempt": false
+      },
+      "subj-12": {
+        "ca1": 18,
+        "ca2": 18,
+        "exam": 44,
+        "isExempt": false
+      },
+      "subj-13": {
+        "ca1": 20,
+        "ca2": 20,
+        "exam": 50,
+        "isExempt": false
+      },
+      "subj-14": {
+        "ca1": 19,
+        "ca2": 20,
+        "exam": 37,
+        "isExempt": false
+      },
+      "subj-15": {
+        "ca1": 20,
+        "ca2": 16,
+        "exam": 52,
+        "isExempt": false
+      },
+      "subj-16": {
+        "ca1": 17,
+        "ca2": 20,
+        "exam": 36,
+        "isExempt": false
+      },
+      "subj-17": {
+        "ca1": 19,
+        "ca2": 19,
+        "exam": 50,
+        "isExempt": false
+      }
+    },
+    "stu-18": {
+      "subj-1": {
+        "ca1": 12,
+        "ca2": 15,
+        "exam": 42,
+        "isExempt": false
+      },
+      "subj-2": {
+        "ca1": 20,
+        "ca2": 18,
+        "exam": 42,
+        "isExempt": false
+      },
+      "subj-3": {
+        "ca1": 20,
+        "ca2": 20,
+        "exam": 46,
+        "isExempt": false
+      },
+      "subj-4": {
+        "ca1": 20,
+        "ca2": 20,
+        "exam": 50,
+        "isExempt": false
+      },
+      "subj-5": {
+        "ca1": 20,
+        "ca2": 20,
+        "exam": 56,
+        "isExempt": false
+      },
+      "subj-6": {
+        "ca1": 18,
+        "ca2": 16,
+        "exam": 48,
+        "isExempt": false
+      },
+      "subj-7": {
+        "ca1": 16,
+        "ca2": 20,
+        "exam": 50,
+        "isExempt": false
+      },
+      "subj-8": {
+        "ca1": 20,
+        "ca2": 18,
+        "exam": 60,
+        "isExempt": false
+      },
+      "subj-9": {
+        "ca1": 20,
+        "ca2": 20,
+        "exam": 49,
+        "isExempt": false
+      },
+      "subj-10": {
+        "ca1": 14,
+        "ca2": 18,
+        "exam": 51,
+        "isExempt": false
+      },
+      "subj-11": {
+        "ca1": 19,
+        "ca2": 19,
+        "exam": 52,
+        "isExempt": false
+      },
+      "subj-12": {
+        "ca1": 19,
+        "ca2": 14,
+        "exam": 48,
+        "isExempt": false
+      },
+      "subj-13": {
+        "ca1": 18,
+        "ca2": 19,
+        "exam": 47,
+        "isExempt": false
+      },
+      "subj-14": {
+        "ca1": 19,
+        "ca2": 19,
+        "exam": 49,
+        "isExempt": false
+      },
+      "subj-15": {
+        "ca1": 16,
+        "ca2": 20,
+        "exam": 52,
+        "isExempt": false
+      },
+      "subj-16": {
+        "ca1": 17,
+        "ca2": 20,
+        "exam": 52,
+        "isExempt": false
+      },
+      "subj-17": {
+        "ca1": 13,
+        "ca2": 13,
+        "exam": 56,
+        "isExempt": false
+      }
+    },
+    "stu-19": {
+      "subj-1": {
+        "ca1": 6,
+        "ca2": 8,
+        "exam": 35,
+        "isExempt": false
+      },
+      "subj-2": {
+        "ca1": 19,
+        "ca2": 10,
+        "exam": 36,
+        "isExempt": false
+      },
+      "subj-3": {
+        "ca1": 9,
+        "ca2": 9,
+        "exam": 30,
+        "isExempt": false
+      },
+      "subj-4": {
+        "ca1": 14,
+        "ca2": 20,
+        "exam": 27,
+        "isExempt": false
+      },
+      "subj-5": {
+        "ca1": 20,
+        "ca2": 20,
+        "exam": 40,
+        "isExempt": false
+      },
+      "subj-6": {
+        "ca1": 14,
+        "ca2": 11,
+        "exam": 34,
+        "isExempt": false
+      },
+      "subj-7": {
+        "ca1": 10,
+        "ca2": 20,
+        "exam": 40,
+        "isExempt": false
+      },
+      "subj-8": {
+        "ca1": 20,
+        "ca2": 12,
+        "exam": 60,
+        "isExempt": false
+      },
+      "subj-9": {
+        "ca1": 18,
+        "ca2": 15,
+        "exam": 42,
+        "isExempt": false
+      },
+      "subj-10": {
+        "ca1": null,
+        "ca2": null,
+        "exam": null,
+        "isExempt": true
+      },
+      "subj-11": {
+        "ca1": 16,
+        "ca2": 16,
+        "exam": 46,
+        "isExempt": false
+      },
+      "subj-12": {
+        "ca1": 14,
+        "ca2": 14,
+        "exam": 42,
+        "isExempt": false
+      },
+      "subj-13": {
+        "ca1": 14,
+        "ca2": 18,
+        "exam": 46,
+        "isExempt": false
+      },
+      "subj-14": {
+        "ca1": 19,
+        "ca2": 19,
+        "exam": 39,
+        "isExempt": false
+      },
+      "subj-15": {
+        "ca1": 13,
+        "ca2": 16,
+        "exam": 42,
+        "isExempt": false
+      },
+      "subj-16": {
+        "ca1": 9,
+        "ca2": 14,
+        "exam": 36,
+        "isExempt": false
+      },
+      "subj-17": {
+        "ca1": 15,
+        "ca2": 15,
+        "exam": 52,
+        "isExempt": false
+      }
+    },
+    "stu-20": {
+      "subj-1": {
+        "ca1": 18,
+        "ca2": 11,
+        "exam": 51,
+        "isExempt": false
+      },
+      "subj-2": {
+        "ca1": 20,
+        "ca2": 17,
+        "exam": 56,
+        "isExempt": false
+      },
+      "subj-3": {
+        "ca1": 20,
+        "ca2": 20,
+        "exam": 51,
+        "isExempt": false
+      },
+      "subj-4": {
+        "ca1": 20,
+        "ca2": 20,
+        "exam": 56,
+        "isExempt": false
+      },
+      "subj-5": {
+        "ca1": 20,
+        "ca2": 20,
+        "exam": 59,
+        "isExempt": false
+      },
+      "subj-6": {
+        "ca1": 20,
+        "ca2": 19,
+        "exam": 57,
+        "isExempt": false
+      },
+      "subj-7": {
+        "ca1": 16,
+        "ca2": 20,
+        "exam": 58,
+        "isExempt": false
+      },
+      "subj-8": {
+        "ca1": 20,
+        "ca2": 20,
+        "exam": 60,
+        "isExempt": false
+      },
+      "subj-9": {
+        "ca1": 20,
+        "ca2": 20,
+        "exam": 55,
+        "isExempt": false
+      },
+      "subj-10": {
+        "ca1": null,
+        "ca2": null,
+        "exam": null,
+        "isExempt": true
+      },
+      "subj-11": {
+        "ca1": 19,
+        "ca2": 19,
+        "exam": 52,
+        "isExempt": false
+      },
+      "subj-12": {
+        "ca1": 19,
+        "ca2": 18,
+        "exam": 55,
+        "isExempt": false
+      },
+      "subj-13": {
+        "ca1": 20,
+        "ca2": 20,
+        "exam": 52,
+        "isExempt": false
+      },
+      "subj-14": {
+        "ca1": 20,
+        "ca2": 19,
+        "exam": 60,
+        "isExempt": false
+      },
+      "subj-15": {
+        "ca1": 17,
+        "ca2": 20,
+        "exam": 56,
+        "isExempt": false
+      },
+      "subj-16": {
+        "ca1": 15,
+        "ca2": 20,
+        "exam": 53,
+        "isExempt": false
+      },
+      "subj-17": {
+        "ca1": 19,
+        "ca2": 19,
+        "exam": 56,
+        "isExempt": false
+      }
+    }
+  }
+}

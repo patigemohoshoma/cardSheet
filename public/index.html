@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>CardSheet • Nigerian School Broadsheet & Report Cards</title>
+  <link rel="icon" type="image/png" href="/cardsheet-icon.png">
+  <link rel="shortcut icon" href="/favicon.ico">
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              50: '#ecfdf5',
+              100: '#d1fae5',
+              600: '#059669',
+              700: '#047857',
+              800: '#065f46',
+              900: '#064e3b',
+              950: '#022c22',
+            }
+          }
+        }
+      }
+    }
+  </script>
+
+  <link rel="stylesheet" href="css/styles.css">
+  <style>
+    /* Navigation state classes */
+    .nav-active {
+      color: #065f46 !important;
+      background-color: #ecfdf5 !important;
+      border-color: #059669 !important;
+    }
+
+    .nav-inactive {
+      color: #4b5563 !important;
+      background-color: transparent !important;
+    }
+
+    .nav-inactive:hover {
+      color: #111827 !important;
+      background-color: #f3f4f6 !important;
+    }
+
+    /* Mobile bottom nav active */
+    .mobile-nav-active {
+      color: #059669 !important;
+    }
+  </style>
+</head>
+
+<body class="bg-slate-100 text-slate-800 min-h-screen flex flex-col antialiased">
+
+  <!-- Desktop & Tablet Top Navigation Header -->
+  <header class="no-print bg-white border-b border-gray-200 sticky top-0 z-30 shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16">
+
+        <!-- Brand & Title -->
+        <div class="flex items-center gap-3">
+          <div
+            class="w-10 h-10 rounded-xl flex items-center justify-center text-white font-black text-lg shadow-md shadow-emerald-700/20">
+
+            <img src="./cardsheet-icon.png" alt="logo" class="h-5 w-5" viewBox="0 0  12 12">
+          </div>
+          <div>
+            <div class="flex items-center gap-2">
+              <h1 class="text-sm sm:text-base font-extrabold text-slate-900 tracking-tight leading-none">
+                CardSheet
+              </h1>
+              <!-- <span
+                class="inline-flex items-center px-1.5 py-0.5 rounded text-[10px] font-bold bg-emerald-100 text-emerald-800 border border-emerald-200">
+                JSS 1-3 Engine
+              </span> -->
+            </div>
+            <p class="text-[11px] text-gray-500 font-medium">
+              Zero-Bloat Broadsheet & Report Card Compiler
+            </p>
+          </div>
+        </div>
+
+        <!-- Global Class Switcher -->
+        <div class="hidden sm:flex items-center gap-3">
+          <div class="flex items-center gap-2 bg-slate-50 border border-gray-300 rounded-lg px-2.5 py-1">
+            <span class="text-[11px] font-bold text-gray-500 uppercase tracking-wider">Class:</span>
+            <select id="globalClassSelector"
+              class="text-xs font-bold text-slate-800 bg-transparent focus:outline-none cursor-pointer">
+              <!-- Dynamically populated -->
+            </select>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Desktop Tab Bar -->
+      <nav class="hidden md:flex space-x-1 border-t border-gray-100 py-1.5 text-xs font-semibold overflow-x-auto">
+        <button data-tab-target="scores" class="nav-active px-3 py-1.5 rounded-lg flex items-center gap-1.5 transition">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+              d="M11 5H6a2 2 0 00-2 2v11a2 2 0 002 2h11a2 2 0 002-2v-5m-1.414-9.414a2 2 0 112.828 2.828L11.828 15H9v-2.828l8.586-8.586z">
+            </path>
+          </svg>
+          Score Entry
+        </button>
+        <button data-tab-target="broadsheet"
+          class="nav-inactive px-3 py-1.5 rounded-lg flex items-center gap-1.5 transition">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+              d="M9 17v-2m3 2v-4m3 4v-6m2 10H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z">
+            </path>
+          </svg>
+          Master Broadsheet
+        </button>
+        <button data-tab-target="reportcard"
+          class="nav-inactive px-3 py-1.5 rounded-lg flex items-center gap-1.5 transition">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+              d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253">
+            </path>
+          </svg>
+          Student Report Cards
+        </button>
+        <button data-tab-target="roster"
+          class="nav-inactive px-3 py-1.5 rounded-lg flex items-center gap-1.5 transition">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+              d="M12 4.354a4 4 0 110 5.292M15 21H3v-1a6 6 0 0112 0v1zm0 0h6v-1a6 6 0 00-9-5.197M13 7a4 4 0 11-8 0 4 4 0 018 0z">
+            </path>
+          </svg>
+          Roster & Subjects
+        </button>
+        <button data-tab-target="classes"
+          class="nav-inactive px-3 py-1.5 rounded-lg flex items-center gap-1.5 transition">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+              d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4">
+            </path>
+          </svg>
+          Classes & Rules
+        </button>
+        <button data-tab-target="settings"
+          class="nav-inactive px-3 py-1.5 rounded-lg flex items-center gap-1.5 transition">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+              d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z">
+            </path>
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z">
+            </path>
+          </svg>
+          Settings
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Mobile Top Bar with Active Class Info & Switcher -->
+  <div
+    class="no-print md:hidden bg-white border-b border-gray-200 px-3 py-2 flex items-center justify-between shadow-xs gap-2">
+    <div class="flex-1 min-w-0">
+      <div class="flex items-center gap-1.5">
+        <select id="mobileClassSelector"
+          class="text-xs font-bold text-slate-800 bg-slate-50 border border-gray-300 rounded px-1.5 py-0.5 max-w-[190px] truncate focus:outline-none">
+          <!-- Dynamically populated -->
+        </select>
+        <span id="activeClassPill"
+          class="text-[10px] font-bold px-1.5 py-0.5 rounded bg-emerald-100 text-emerald-800 shrink-0">
+          20 Students
+        </span>
+      </div>
+      <p id="activeClassSubtitle" class="text-[10px] text-gray-500 truncate mt-0.5">2nd Term • 2024/2025</p>
+    </div>
+    <button onclick="document.querySelector('[data-tab-target=classes]').click()"
+      class="shrink-0 px-2 py-1 text-xs text-emerald-700 bg-emerald-50 rounded border border-emerald-200 font-bold">
+      + Class
+    </button>
+  </div>
+
+  <!-- Main Workspace Content Area -->
+  <main class="flex-1 max-w-7xl w-full mx-auto p-3 sm:p-6 pb-24 md:pb-8">
+    <div id="tabContent">
+      <!-- Dynamically rendered according to active tab -->
+    </div>
+  </main>
+
+  <!-- Mobile Bottom Floating Navigation Bar -->
+  <nav id="bottomNav"
+    class="no-print md:hidden fixed bottom-0 left-0 right-0 z-40 bg-white border-t border-gray-200 shadow-lg px-2 py-1 flex items-center justify-around text-[10px] font-semibold text-gray-500">
+    <button data-tab-target="scores" class="flex flex-col items-center py-1 px-2 mobile-nav-active">
+      <svg class="w-5 h-5 mb-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+          d="M11 5H6a2 2 0 00-2 2v11a2 2 0 002 2h11a2 2 0 002-2v-5m-1.414-9.414a2 2 0 112.828 2.828L11.828 15H9v-2.828l8.586-8.586z">
+        </path>
+      </svg>
+      <span>Scores</span>
+    </button>
+    <button data-tab-target="broadsheet" class="flex flex-col items-center py-1 px-2">
+      <svg class="w-5 h-5 mb-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+          d="M9 17v-2m3 2v-4m3 4v-6m2 10H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z">
+        </path>
+      </svg>
+      <span>Broadsheet</span>
+    </button>
+    <button data-tab-target="reportcard" class="flex flex-col items-center py-1 px-2">
+      <svg class="w-5 h-5 mb-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+          d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253">
+        </path>
+      </svg>
+      <span>Report</span>
+    </button>
+    <button data-tab-target="roster" class="flex flex-col items-center py-1 px-2">
+      <svg class="w-5 h-5 mb-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+          d="M12 4.354a4 4 0 110 5.292M15 21H3v-1a6 6 0 0112 0v1zm0 0h6v-1a6 6 0 00-9-5.197M13 7a4 4 0 11-8 0 4 4 0 018 0z">
+        </path>
+      </svg>
+      <span>Roster</span>
+    </button>
+    <button data-tab-target="classes" class="flex flex-col items-center py-1 px-2">
+      <svg class="w-5 h-5 mb-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+          d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4">
+        </path>
+      </svg>
+      <span>Classes</span>
+    </button>
+  </nav>
+
+  <!-- Modals Insertion Point -->
+  <div id="modalContainer"></div>
+
+  <!-- Notification Toast -->
+  <div id="toast" class="opacity-0 pointer-events-none transition-all duration-300"></div>
+
+  <!-- Application Script Bundle -->
+  <script src="js/gradingEngine.js"></script>
+  <script src="js/sampleData.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/broadsheet.js"></script>
+  <script src="js/reportCard.js"></script>
+  <script src="js/app.js"></script>
+</body>
+
+</html>
