@@ -1,19 +1,19 @@
-# Teacher Result Portal 🇳🇬
+# cardSheet Result Portal
 ### Zero-Bloat Nigerian School Broadsheet & Report Card Compiler
 
 A fast, intuitive, mobile-first web application designed specifically for Nigerian primary and secondary school teachers to compile continuous assessments, generate termly broadsheets, and print executive student report cards.
 
 ---
 
-## 🌟 Key Features
+## Key Features
 
-### 1. 📱 Mobile-First Fast Score Entry
+### 1. Mobile-First Fast Score Entry
 - **3-Touch Navigation**: Choose Class → Choose Subject → Enter continuous assessments and exam scores.
 - **Live Keystroke Calculation**: CA1 (20) + CA2 (20) auto-sums CA Total (40), and Exam (60) auto-computes Subject Total (100), Grade, and Remarks in real time.
 - **Rapid Keyboard / Mobile Advancement**: Press **Enter** to jump immediately to the next input or student.
 - **Religious Exemption Handling**: Students exempt from C.R.S or optional subjects (e.g., Muslim students) are marked with 1 click; the engine calculates percentages fairly by dividing by offered subjects rather than penalizing their score.
 
-### 2. 📊 Template-Accurate Master Broadsheet (JSS 1 - 3)
+### 2. Template-Accurate Master Broadsheet (JSS 1 - 3)
 - Replicates the exact broadsheet format from **Mr. Pat-Igemoh Emmanuel's JSS ONE 2024/2025 Session**.
 - **17 Subjects with Sub-Columns**: CA1 (20), CA2 (20), CA Total (40), Exam (60), Subject Total (100).
 - **Summary Analytics**: Term Total, 1st Term Carry-Over, Cumulative Average, Percentage (%), Grade (A–F), Class Position (1st, 2nd, 3rd, ...), and Qualitative Remark.
@@ -21,7 +21,7 @@ A fast, intuitive, mobile-first web application designed specifically for Nigeri
 - **1-Click Export CSV**: Compatible with Microsoft Excel.
 - **Landscape Print Layout**: Formatted for A4/A3 landscape master records.
 
-### 3. 🎓 Agency-Grade A4 Printable Student Report Cards
+### 3. Agency-Grade A4 Printable Student Report Cards
 - Select any student by name or navigate with Previous/Next controls.
 - **Institutional Header**: School Crest/Seal, School Motto, Address, Phone Number, and Student Passport photo box.
 - **Full Cognitive Record**: Complete subject breakdown with continuous assessment and terminal examination scores.
@@ -31,7 +31,7 @@ A fast, intuitive, mobile-first web application designed specifically for Nigeri
 - **1-Page A4 Print Stylesheet**: Precision `@media print` rules prevent table breaks or blank second pages.
 - **💬 1-Click WhatsApp Direct Dispatch**: Generates a pre-filled `wa.me` message with the student's marks and teacher's remark to send directly to parents with zero friction.
 
-### 4. 🏫 School Level Categories & Term Aggregation
+### 4. School Level Categories & Term Aggregation
 - **School Levels**:
   - `JSS 1 - 3 (Junior Secondary)` — **Active Operational Engine**
   - `Nursery / Early Years` (Extensible Architecture)
@@ -47,7 +47,7 @@ A fast, intuitive, mobile-first web application designed specifically for Nigeri
 
 ---
 
-## 🚀 Quick Start Guide
+## Quick Start Guide
 
 ### 1. Prerequisites
 - Node.js (v18 or higher)
@@ -74,7 +74,7 @@ To use on a smartphone or tablet:
 
 ---
 
-## 📂 Project Structure
+## Project Structure
 
 ```
 TeacherResultPortal/
@@ -99,7 +99,7 @@ TeacherResultPortal/
 
 ---
 
-## 📋 Verified Sample Broadsheet Test Results
+## Verified Sample Broadsheet Test Results
 
 All 20 students from the attached broadsheet were tested against the engine (`node testEngine.js`):
 
